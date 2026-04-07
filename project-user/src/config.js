@@ -1,0 +1,1 @@
+export const urlImage="http://localhost/doan/public/images/";

@@ -1,0 +1,316 @@
+body {
+    font-size: .875rem;
+    text-size-adjust: none;
+    -webkit-text-size-adjust: none;
+}
+p {
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+}
+.order-detail {
+    background: #f5f5f5;
+    box-shadow: 0 0 0 2px #f5f5f5;
+    min-height: 740px;
+}
+.detail {
+    background-color: #fff;
+    border-radius: 2px;
+    box-shadow: 0 1px 1px 0 rgba(0, 0, 0, .05);
+}
+.menu {
+    align-items: center;
+    display: flex;
+    font-size: 14px;
+    justify-content: space-between;
+    line-height: 16px;
+    padding: 20px 24px;
+}
+.menu > .bt-1 {
+    background: none;
+    border: 0;
+    color: rgba(0, 0, 0, .54);
+    display: flex;
+    margin-right: 16px;
+    padding: 0;
+
+}
+.menu > .bt-1 > span {
+    background: none;
+    border: 0;
+    color: rgba(0, 0, 0, .54);
+    display: flex;
+    margin-right: 16px;
+    padding: 0;
+
+}
+.menu > .bt > svg {
+    font-size: 14px;
+    height: 16px;
+    margin: 0 5px 0 0;
+}
+.menu > .tag-1 {
+    display: flex;
+    text-align: right;
+}
+.menu > .tag-2 {
+    margin: 0 16px;
+}
+.menu > .tag-3 {
+    color: #ee4d2d;
+    text-transform: uppercase;
+}
+.peteXU {
+    border-bottom: 1px dotted rgba(0, 0, 0, .09);
+    height: 0;
+    position: relative;
+    width: 100%;
+}
+.fT_AQM {
+    right: 0;
+    transform: translate(50%, -50%);
+}
+.RgsTlq {
+    padding: 40px 24px;
+    display: flex;
+}
+.stepper {
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+.stepper-step {
+    cursor: default;
+    text-align: center;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+    width: 140px;
+    z-index: 1;
+}
+.stepper-step-text {
+    color: rgba(0, 0, 0, .8);
+    font-size: .875rem;
+    line-height: 1.25rem;
+    margin: 1.25rem 0 .25rem;
+    text-transform: capitalize;
+}
+.stepper-step-icon--finish {
+    border-color: #2dc258;
+    color: #2dc258;
+}
+svg:not(:root) {
+    overflow: hidden;
+}
+.stepper-step-date {
+    color: rgba(0, 0, 0, .26);
+    font-size: .75rem;
+    height: .875rem;
+}
+.stepper-line {
+    height: 4px;
+    position: absolute;
+    top: 29px;
+    width: 100%;
+}
+.stepper-line-background, .stepper-line-foreground {
+    box-sizing: border-box;
+    height: 100%;
+    margin: 0 70px;
+    position: absolute;
+    width: calc(100% - 140px);
+}
+.TCV5k7:first-child {
+    border: 0;
+}
+.TCV5k7 {
+    align-items: center;
+    background-color: #fffcf5;
+    border-top: 1px dotted rgba(0, 0, 0, .09);
+    box-sizing: border-box;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    padding: 12px 24px;
+}
+.CwM4QF {
+    padding: 0 12px 0 0;
+    text-align: left;
+    word-wrap: break-word;
+    color: rgba(0, 0, 0, .54);
+    font-size: 12px;
+    line-height: 16px;
+}
+.m4BV8O {
+    flex-shrink: 0;
+    text-align: right;
+}
+div {
+    display: block;
+    unicode-bidi: isolate;
+}
+/*--------------------------------------------*/
+.TWLNg9 {
+    padding: 3px 0;
+}
+.qJkRlY {
+    background-image: repeating-linear-gradient(45deg, #6fa6d6, #6fa6d6 33px, transparent 0, transparent 41px, #f18d9b 0, #f18d9b 74px, transparent 0, transparent 82px);
+    background-position-x: -1.875rem;
+    background-size: 7.25rem .1875rem;
+    height: .1875rem;
+    width: 100%;
+}
+.sZoQ_a {
+    align-items: flex-end;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 0 12px;
+}
+.S2fAjM {
+    color: rgba(0, 0, 0, .8);
+    font-size: 20px;
+    line-height: 24px;
+    text-transform: capitalize;
+}
+.ECYCKw {
+    align-items: flex-start;
+    display: flex;
+    line-height: 14px;
+    max-width: 50%;
+}
+.Azh6RS {
+    font-size: 12px;
+    text-align: right;
+    word-wrap: break-word;
+    color: rgba(0, 0, 0, .54);
+}
+.PC1hTf {
+    display: flex;
+}
+.jXhS5s {
+    flex: 1;
+    line-height: 22px;
+    max-width: 100%;
+    padding: 10px 24px 0 0;
+}
+.jXhS5s > div {
+    font-size: 15px;
+}
+.BWtzco {
+    color: rgba(0, 0, 0, .8);
+    margin: 0 0 7px;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.rRE7pF {
+    color: rgba(0, 0, 0, .54);
+    font-size: 12px;
+    white-space: pre-line;
+}
+.vI5S3N {
+    border-left: 1px solid rgba(0, 0, 0, .09);
+    padding: 4px 0 0 12px;
+    width: 620px;
+}
+.J5ACWV {
+    align-items: flex-start;
+    display: flex;
+    gap: 12px;
+    padding: 0;
+    position: relative;
+}
+.SFVZ1q {
+    background: #d8d8d8;
+    height: 100%;
+    left: 12px;
+    position: absolute;
+    top: 12px;
+    width: 1px;
+}
+.qhDYac {
+    align-items: flex-start;
+    color: rgba(0, 0, 0, .54);
+    display: flex;
+    flex-wrap: nowrap;
+    font-size: 14px;
+    justify-content: flex-start;
+    width: 100%;
+}
+.OFUToM {
+    align-items: center;
+    display: flex;
+    height: 24px;
+    justify-content: center;
+    min-width: 24px;
+    width: 24px;
+}
+.e73NiD {
+    color: rgba(0, 0, 0, .8);
+    flex-shrink: 0;
+    margin-top: 3px;
+    padding: 0 12px;
+    width: 120px;
+}
+.LKrsme {
+    min-width: 0;
+}
+.fQNud3 {
+    color: #05a;
+    cursor: pointer;
+    font-weight: 700;
+    padding-left: 170px;
+}
+.LKrsme p {
+    word-wrap: break-word;
+    line-height: 20px;
+    margin: 1px 0 8px;
+}
+/*----------------------------------------------------------*/
+.product {
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+  }
+  
+  .product > div {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px; /* Để tạo khoảng cách giữa các sản phẩm */
+  }
+  .product > div p {
+    font-weight: bold;
+    display: inline; /* Không xuống dòng */
+    margin: 0; /* Xóa margin mặc định */
+  }
+  
+  .product > div img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover; /* Để ảnh không bị méo */
+    margin-right: 20px;
+    border-radius: 5px; /* Làm cho viền ảnh cong để đẹp hơn */
+    box-shadow: 0px 0px 5px 0px rgba(0,0,0,0.3); /* Bóng đổ để tạo chiều sâu */
+  }
+  /*-----MOBILE--------*/
+  @media (max-width: 420px) {
+    .tag-3{
+        font-size: 10px;
+        white-space: nowrap;
+    }
+    .bt > span {
+        white-space: nowrap;
+    }
+    .bt > svg {
+        display: none;
+    }
+  }
+  @media (max-width: 477px) {
+    .tag-3{
+        font-size: 10px;
+    }
+  }
